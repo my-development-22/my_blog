@@ -1,0 +1,72 @@
+/* General styles for the whole page */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Lato:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    background-color: #F0F8F0; /* A very light, minty green */
+    color: #333;
+    line-height: 1.7;
+}
+
+/* --- SECTION 1: HEADER STYLING --- */
+header {
+    background-color: #2E8B57; /* Sea green */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: 'Merriweather', serif;
+    font-size: 3em;
+}
+
+/* --- SECTION 2: MAIN CONTENT STYLING --- */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+article {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-left: 5px solid #8B4513; /* Saddle brown accent */
+}
+
+article h2 {
+    font-family: 'Merriweather', serif;
+    color: #2E8B57; /* Sea green for headings */
+    font-size: 2em;
+    margin-top: 0;
+}
+
+article h3 {
+    font-family: 'Lato', sans-serif;
+    color: #777;
+    font-size: 0.9em;
+    font-weight: bold;
+    margin-top: -15px;
+    text-transform: uppercase;
+}
+
+.article-image {
+    width: 100%; /* Make the image responsive */
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* --- SECTION 3: FOOTER STYLING --- */
+footer {
+    background-color: #2E8B57; /* Same as the header */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
